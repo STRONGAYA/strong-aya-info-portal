@@ -16,6 +16,26 @@
       ],
       "resources": [
         {
+          "title": "Neoadjuvant Chemotherapy: What to Expect Before Surgery",
+          "url": "https://beatcancer.eu/resources/neoadjuvant-chemotherapy-what-it-is-how-it-works-and-who-gets-it/",
+          "excerpt": "Neoadjuvant chemotherapy can feel like treatment in the wrong order. Here's why chemo before surgery is standard for…",
+          "type": "Article",
+          "topic": "Quality of Life",
+          "date": "2026-09-06",
+          "image": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2026%2F05%2F23-chemo-moskrvothhec.jpg&w=640&q=75",
+          "image_fallback": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2026%2F05%2F23-chemo-moskrvothhec.jpg&w=384&q=75"
+        },
+        {
+          "title": "How Long After Chemotherapy Can You Drink Alcohol? Tips for Safe Recovery",
+          "url": "https://beatcancer.eu/resources/how-long-after-chemotherapy-can-you-drink-alcohol/",
+          "excerpt": "How long after chemotherapy can you drink alcohol depends on your drugs, your liver and your cancer. Here is a…",
+          "type": "Article",
+          "topic": "Late Effects of Treatment",
+          "date": "2026-09-02",
+          "image": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2025%2F01%2Fcaution-with-alcohol-after-chemotherapy.jpeg&w=640&q=75",
+          "image_fallback": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2025%2F01%2Fcaution-with-alcohol-after-chemotherapy.jpeg&w=384&q=75"
+        },
+        {
           "title": "Top Things Not to Do While on Chemotherapy: Essential Tips for Patients",
           "url": "https://beatcancer.eu/resources/things-not-to-do-while-on-chemotherapy/",
           "excerpt": "Navigate the complexities of chemotherapy with essential tips on what to avoid during treatment. From dietary choices…",
@@ -24,26 +44,6 @@
           "date": "2026-08-18",
           "image": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2024%2F10%2Fwhat-not-to-do-during-chemotherapy.webp&w=640&q=75",
           "image_fallback": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2024%2F10%2Fwhat-not-to-do-during-chemotherapy.webp&w=384&q=75"
-        },
-        {
-          "title": "How to Sleep with a Chemo Port: Comfort Tips That Actually Work",
-          "url": "https://beatcancer.eu/resources/how-to-sleep-with-a-chemo-port-comfort-tips-that-actually-work/",
-          "excerpt": "Nobody warns you about how hard it is to sleep with a chemo port. Your oncology team covered the medical basics — keep…",
-          "type": "Article",
-          "topic": "Quality of Life",
-          "date": "2026-06-06",
-          "image": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2026%2F04%2F15-1-sleeping-mok3td9wdruh.jpg&w=640&q=75",
-          "image_fallback": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2026%2F04%2F15-1-sleeping-mok3td9wdruh.jpg&w=384&q=75"
-        },
-        {
-          "title": "How Long Does Chemo Take? Timelines, Cycles, and What to Expect",
-          "url": "https://beatcancer.eu/resources/how-long-does-chemo-take-timelines-cycles-and-what-to-expect/",
-          "excerpt": "How long does chemo take? We break it into three answers: the hours a single treatment day really takes, how cycles…",
-          "type": "Article",
-          "topic": "Quality of Life",
-          "date": "2026-06-05",
-          "image": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2026%2F05%2F24-1-chemo-time-moslfmo27j0o.jpg&w=640&q=75",
-          "image_fallback": "https://beatcancer.eu/_next/image/?url=%2Fwp-content%2Fuploads%2F2026%2F05%2F24-1-chemo-time-moslfmo27j0o.jpg&w=384&q=75"
         }
       ]
     },

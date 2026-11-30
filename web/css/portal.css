@@ -979,16 +979,25 @@ html.mode-dark .page img {
     max-width: min(220px, calc(100vw - 16px));
     white-space: normal;
     text-align: center;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.15s ease;
+    /* not in capitals like the header links it belongs to */
+    text-transform: none;
+    letter-spacing: normal;
+    /* not rendered until shown: a hidden bubble near the edge of the
+       page would still widen it and add a horizontal scroll */
+    display: none;
     z-index: 500;
 }
 
 [data-tooltip]:hover::after,
 [data-tooltip]:focus-visible::after {
-    opacity: 1;
-    visibility: visible;
+    display: block;
+    animation: tooltip-in 0.15s ease;
+}
+
+@keyframes tooltip-in {
+    from {
+        opacity: 0;
+    }
 }
 
 /* the last tool button sits at the right edge: its bubble hangs to the left */
@@ -1000,8 +1009,7 @@ html.mode-dark .page img {
 
 /* Escape hides the tooltips until the pointer or the focus moves on */
 .tooltips-dismissed [data-tooltip]::after {
-    opacity: 0;
-    visibility: hidden;
+    display: none;
 }
 
 /* disabled header/footer links to strongaya.eu (portal.js): a wider
@@ -1013,6 +1021,7 @@ html.mode-dark .page img {
 }
 
 .offsite-link[data-tooltip]::after {
+    box-sizing: border-box; /* the 260px that portal.js keeps inside the viewport */
     width: 260px;
     max-width: none;
     left: var(--tip-left, 0);
